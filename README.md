@@ -107,15 +107,11 @@ text --> [SDR Encoder] --> sparse bits (Vec<u16>)
 | `default` | Full 256K-bit SDR |
 | `lite` | Reduced 16K-bit SDR for embedded devices |
 
-## Licensing
+## License
 
-This project is licensed under **Business Source License 1.1 (BSL 1.1)**.
-Copyright 2026 **Oleksandr Tepliuk**.
+Licensed under the **Apache License, Version 2.0**. Copyright 2026 **Oleksandr Tepliuk**.
 
-* **For developers and researchers:** Non-commercial use, testing, and research is completely free.
-* **For hardware manufacturers (Embedded):** Free integration of Aura Core as a component within larger products (drones, sensors, IoT) where Aura is not the primary product being sold.
-* **Commercial restriction:** Reselling Aura Core as a standalone classification service or cloud database is prohibited without a commercial license.
-* **Future:** On February 1, 2029, this code automatically transitions to **Apache 2.0** license.
+You are free to use, modify, and distribute Aura Core for any purpose — commercial or non-commercial — subject to the terms of the Apache 2.0 license.
 
 See [LICENSE](LICENSE) for full terms.
 

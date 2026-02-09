@@ -23,7 +23,7 @@
             "repositoryUrl": {
                 "url": "https://github.com/teolex2020/aura-core"
             },
-            "licenses": ["spdx:BUSL-1.1"],
+            "licenses": ["spdx:Apache-2.0"],
             "tags": [
                 "rust",
                 "pattern-matching",

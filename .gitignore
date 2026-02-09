@@ -1,0 +1,6 @@
+/target
+Cargo.lock
+*.aura
+*.idx
+brain_data/
+demo_brain/

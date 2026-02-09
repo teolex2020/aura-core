@@ -1,0 +1,46 @@
+Business Source License 1.1
+
+Parameters
+----------------------------------------------------------------------
+Licensor:           Oleksandr Tepliuk
+Licensed Work:      Aura Memory Core (v1.8+) - including SDR engine,
+                    O(k) index, and basic storage modules.
+Additional Use Grant:
+                    1. Non-production use, research, and testing is permitted
+                       without charge.
+                    2. Integration as an embedded component within a larger
+                       product (e.g., drone firmware, sensor system, IoT device)
+                       where the Licensed Work is not the primary product
+                       offering is permitted.
+                    3. Redistribution in open-source projects that do not
+                       compete with the Licensor's primary business is allowed.
+Use Limit:          Commercial use as a standalone pattern classification service,
+                    signal/RF classification product, memory-as-a-service
+                    offering, or any product where the Licensed Work
+                    constitutes the primary value proposition is prohibited
+                    without a separate commercial license from the Licensor.
+Change Date:        2029-02-01
+Change License:     Apache License, Version 2.0
+----------------------------------------------------------------------
+
+Terms
+----------------------------------------------------------------------
+The Licensor hereby grants you the right to copy, modify, create
+derivative works, redistribute, and make non-production use of the
+Licensed Work. The Licensor may make an Additional Use Grant, which
+outlines conditions under which production use of the Licensed Work
+is permitted.
+
+Production use of the Licensed Work is permitted only if (a) the
+production use complies with the Use Limit, or (b) the production use
+occurs on or after the Change Date.
+
+On the Change Date, or in the event of a change of control of the
+Licensor, the Licensed Work shall automatically be governed by the
+Change License.
+
+This License does not grant you any right to use the Licensor's
+trademarks or logos.
+
+THE LICENSED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED.
